@@ -1,0 +1,47 @@
+[
+    {
+        "id": 1,
+        "question": "What is the capital of India?",
+        "option1": "Mumbai",
+        "option2": "Delhi",
+        "option3": "Chennai",
+        "option4": "Kolkata",
+        "correct_answer": 2
+    },
+    {
+        "id": 2,
+        "question": "Which language is used for Android development?",
+        "option1": "HTML",
+        "option2": "CSS",
+        "option3": "Java",
+        "option4": "SQL",
+        "correct_answer": 3
+    },
+    {
+        "id": 3,
+        "question": "Which is not an OOP concept?",
+        "option1": "Inheritance",
+        "option2": "Polymorphism",
+        "option3": "Compilation",
+        "option4": "Encapsulation",
+        "correct_answer": 3
+    },
+    {
+        "id": 4,
+        "question": "Which database is used in this project?",
+        "option1": "MySQL",
+        "option2": "MongoDB",
+        "option3": "Oracle",
+        "option4": "None",
+        "correct_answer": 4
+    },
+    {
+        "id": 5,
+        "question": "What does JSP stand for?",
+        "option1": "Java Server Pages",
+        "option2": "Java Simple Program",
+        "option3": "Java Source Page",
+        "option4": "Java Script Program",
+        "correct_answer": 1
+    }
+]
